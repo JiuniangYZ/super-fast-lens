@@ -1,0 +1,11 @@
+{
+  "name": "@my-app/schemas",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "zod": "^3.24"
+  }
+}

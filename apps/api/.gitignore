@@ -1,0 +1,9 @@
+# Wrangler local state & cache
+.wrangler/
+
+# Build output
+dist/
+
+# Local dev secrets
+.dev.vars
+.env.wrangler

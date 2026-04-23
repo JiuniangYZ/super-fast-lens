@@ -1,0 +1,24 @@
+{
+  "name": "@my-app/api",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "dotenv -e .env.wrangler -- wrangler dev",
+    "deploy": "dotenv -e .env.wrangler -- wrangler deploy",
+    "secret:set": "dotenv -e .env.wrangler -- wrangler secret put",
+    "secret:list": "dotenv -e .env.wrangler -- wrangler secret list",
+    "secret:delete": "dotenv -e .env.wrangler -- wrangler secret delete",
+    "//secret": "Usage: pnpm secret:set <NAME>  |  pnpm secret:list  |  pnpm secret:delete <NAME>",
+    "//vars": "Plain (non-secret) vars: edit wrangler.jsonc 'vars' section, then run pnpm deploy"
+  },
+  "dependencies": {
+    "@my-app/schemas": "workspace:*",
+    "hono": "^4"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4",
+    "dotenv-cli": "^11.0.0",
+    "typescript": "^5",
+    "wrangler": "^4"
+  }
+}
